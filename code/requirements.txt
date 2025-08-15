@@ -1,0 +1,4 @@
+robodk==5.9.2 
+numpy==1.26.0 
+matplotlib==3.10.5 
+scipy==1.16.1

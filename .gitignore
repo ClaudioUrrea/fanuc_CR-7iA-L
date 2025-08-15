@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# MATLAB
+*.asv
+*.mat~
+*.m~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# IDEs and editors
+*.swp
+*.swo
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+
+# Large files not versioned
+*.zip
+*.tar.gz
+
+# RoboDK temporary files (if applicable)
+*.rdk~
