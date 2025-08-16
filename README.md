@@ -1,4 +1,4 @@
-Hybrid Adaptive MPC with Edge AI for 6-DoF Industrial Robotic Manipulators
+**Hybrid Adaptive MPC with Edge AI for 6-DoF Industrial Robotic Manipulators**
 
 Repository supporting the paper by Claudio Urrea, submitted to MDPI Mathematics Special Issue "Computation, Modeling and Algorithms for Control Systems" (2025).
 
