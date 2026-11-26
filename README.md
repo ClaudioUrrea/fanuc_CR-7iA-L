@@ -1,6 +1,6 @@
 **Hybrid Adaptive MPC with Edge AI for 6-DoF Industrial Robotic Manipulators**
 
-Repository supporting the paper by Claudio Urrea, submitted to MDPI Mathematics Special Issue "Computation, Modeling and Algorithms for Control Systems" (2025).
+Repository supporting the paper by Claudio Urrea, published in *Mathematics* **2025**, *13*(19), 3066 (Special Issue "Computation, Modeling and Algorithms for Control Systems"). https://doi.org/10.3390/math13193066
 
 Overview
 
@@ -46,7 +46,7 @@ Data/Figures: CC-BY 4.0 (see LICENSE\_DATA.txt)
 
 Citation
 
-Urrea, C. (2025). Hybrid Adaptive MPC... Mathematics. DOI: \[add paper DOI]. Data: Urrea, C. (2025). Supporting Data for Hybrid Adaptive MPC... Figshare. https://doi.org/10.6084/m9.figshare.29886389
+Urrea, C. Hybrid Adaptive MPC with Edge AI for 6-DoF Industrial Robotic Manipulators. Mathematics 2025, 13(19), 3066. https://doi.org/10.3390/math13193066. Data: Urrea, C. (2025). Supporting Data for Hybrid Adaptive MPC... Figshare. https://doi.org/10.6084/m9.figshare.29886389
 
 Last Updated
 
